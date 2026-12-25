@@ -1,0 +1,49 @@
+{
+  "name": "xapis-fyi-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for XAPIs.fyi — Twitter / X API pricing calculator, provider comparison matrix, free tier audit, and twitterapi.io HTTP 410 migration patches.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://xapis.fyi/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/double2dev/xapis-fyi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/double2dev/xapis-fyi-mcp/issues"
+  },
+  "bin": {
+    "xapis-fyi-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "twitter-api",
+    "x-api",
+    "twitter-scraping-api",
+    "twitterapi-io",
+    "pricing-calculator",
+    "xapis-fyi"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
